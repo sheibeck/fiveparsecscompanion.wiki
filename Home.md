@@ -3,5 +3,4 @@ Welcome to the 5 Parsecs Companion wiki! This website is a companion application
 
 ## Tips
 * Printing
-  * Use print from your browser to print your Crew Log
-  * To print a 6 person crew on a single page change your print layout to landscape and set your **margins** to **minimum**
+  * Use print from your browser to print your Crew Log and choose Landscape mode to get a single page for a 6 person crew.
