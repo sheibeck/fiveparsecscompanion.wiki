@@ -9,11 +9,19 @@ This companion app is not intended to replace the book but is intended to be use
 Lists all available Crews that you have created. Clicking the Edit button will take you to the Crew Edit page.
 
 ## Campaign Turn (In progress)
-Tools for helping you play a campaign turn.
+Tools for helping you play a campaign turn. To reroll any section just click on the dice icon for that section. To reroll the entire encounter, click on the large dice near the top of the screen.
 
 ### 1. Travel
 ### 2. World
 ### 3. Battle
+#### Setup
+Choose your battle type, campaign crew size, and difficulty. The rules on determining the enemy pages of the book are accounted for in the companion. Other rules that fall outside of those pages are indicated with checkboxes. We've added an additional input to modify the numbers further if needed.
+
+When using the Specific Enemy box you must enter the enemy name exactly (this is case sensitive). So, if you want to fight cultists, you must type Cultists. If the name is invalid, you will receive a red popup notice. When in doubt, use the exact name and casing from the 5 Parsecs Rulebook for the enemy names.
+
+#### Determine the Enemy
+When rerolling this section, the original dice rolls for determining numbers are not rerolled. This simply rerolls the enemy type. To choose a specific enemy enter the enemy name in the Specific Enemy box at the top and reroll this step OR reroll the entire encounter if you wish.
+Print this in portrait format for the best results. Extra spaces marked by * are additional spaces for your use as you see fit. 
 
 ## Resources
 Resources for the game 5 Parsecs From Home
