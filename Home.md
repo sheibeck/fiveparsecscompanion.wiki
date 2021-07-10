@@ -31,7 +31,9 @@ This section will denote deployment conditions and in the case of a fight with a
 
 #### Determine the Enemy
 When rerolling this section, the original dice rolls for determining numbers are not rerolled. This simply rerolls the enemy type. To choose a specific enemy enter the enemy name in the Specific Enemy box at the top and reroll this step OR reroll the entire encounter if you wish.
-Print this in portrait format for the best results. Extra spaces marked by * are additional spaces for your use as you see fit.
+
+#### Printing
+Print the battle results in portrait format for the best results. Extra spaces marked by * are additional spaces for your use as you see fit. Unique individuals weapon entries are marked with a number preceded by double asterisks (ex. **1)
 
 ## Resources
 Resources for the game 5 Parsecs From Home
