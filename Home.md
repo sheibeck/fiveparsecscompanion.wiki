@@ -24,7 +24,7 @@ The rules on determining the enemy pages of the book are accounted for in the co
 Some world traits affect encounters. Check any traits that apply to the world you are currently on.
 
 ** Specific Enemy**
-When using the Specific Enemy box you must enter the enemy name exactly (this is case sensitive). So, if you want to fight cultists, you must type Cultists. If the name is invalid, you will receive a red popup notice. When in doubt, use the exact name and casing from the 5 Parsecs Rulebook for the enemy names.
+When using the Specific Enemy box, use the exact spelling from the 5 Parsecs Rulebook for the enemy names. If the name is invalid, you will receive a red popup notice.
 
 #### Deployment Conditions
 This section will denote deployment conditions and in the case of a fight with a Rival will tell you the Rival attack type. **Note: if the rival attack type is an Ambush, the number of crew for this mission is automatically reduced by one. Note the dropdown will change when this happens**
