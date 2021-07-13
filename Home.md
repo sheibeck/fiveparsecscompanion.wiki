@@ -12,7 +12,11 @@ Lists all available Crews that you have created. Clicking the Edit button will t
 Tools for helping you play a campaign turn. To reroll any section just click on the dice icon for that section. To reroll the entire encounter, click on the large dice near the top of the screen.
 
 ### 1. Travel
+Helpers for the Travel steps of a campaign turn.
+
 ### 2. World
+Helpers for the World steps of a campaign turn.
+
 ### 3. Battle
 #### Setup
 Choose your battle type, campaign crew size, number of crew participating in this fight, and campaign difficulty.
@@ -38,6 +42,9 @@ Print the battle results in portrait format for the best results. Extra spaces m
 ## Resources
 Resources for the game 5 Parsecs From Home
 
-## Miscellaneous Tips
+## FAQ
 * Printing
   * Use print from your browser to print your Crew Log and choose Landscape mode to get a single page for a 6 person crew.
+* Sometimes the data appears to not show the latest update
+  * This most often shows up when you use more than one device with your account. We use AWS DataSync which stores data on local storage, 
+then queues it up to push to the server. If you log into one device and update the data, then go to your second device, the second device will asynchronously pull updated data from the server. If your data looks out of date, try refreshing your browser again. That will normally fix the issue. Also, make sure you have a good connection to the internet, or it will just pull from your local storage until it contact the server.
