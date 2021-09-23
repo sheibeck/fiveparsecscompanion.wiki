@@ -26,7 +26,7 @@ Helpers for the World steps of a campaign turn.
 
 ### 3. Battle
 #### Setup
-Choose your battle type, campaign crew size, number of crew participating in this fight, and campaign difficulty.
+Choose your battle type, campaign crew size, number of the crew participating in this fight, and campaign difficulty. Rolling the big dice at the top left of the screen makes the initial dice rolls based on the setup you choose. This will show the sub-sections: deployment conditions, notable sights, mission objectives, and determine the enemy.
  
 **Enemy Numbers**
 The rules on determining the enemy pages of the book are accounted for in the companion. Other rules that fall outside of those pages are indicated with checkboxes. We've added an additional input to modify the numbers further if needed. If you discover a rule that isn't being enforced by the companion app, please report it. Then use this box to adjust for the unaccounted rule.
@@ -41,7 +41,7 @@ When using the Specific Enemy box, use the exact spelling from the 5 Parsecs Rul
 Enemy weapons are listed next to their profile in the Determine the Enemy section. The weapon profiles are automatically populated in the Weapons section.
 
 **Unique Individuals**
-Unique individual tables are not populated yet. You will need to roll up your own when they show up they are labeled as __Unique__ and their weapons spaces are noted by *1 && **1. (TBD when this will be implemented.)
+The main roll for Unique Individuals occurs when you roll the dice at the top left of the screen. If you want to re-roll your unique individual dice, you must roll the top-level dice again, the dice next to Determine the Enemy only rerolls the core enemy type, not any of the rolls involved with determining numbers or unique individuals. For insanity mode, however, the extra check for additional enemies will happen when clicking the dice next to Determine the Enemy
 
 #### Deployment Conditions
 This section will denote deployment conditions and in the case of a fight with a Rival will tell you the Rival attack type. **Note: if the rival attack type is an Ambush, the number of crew for this mission is automatically reduced by one. Note the dropdown will change when this happens**
