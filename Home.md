@@ -39,10 +39,14 @@ When rerolling this section, the original dice rolls for determining numbers are
 #### Printing
 Print the battle results in portrait format for the best results. Extra spaces marked by * are additional spaces for your use as you see fit. Unique individuals weapon entries are marked with a number preceded by double asterisks (ex. **1)
 
+### 2. Post-Battle
+Helpers for the Post-Battle steps of a campaign turn.
+
 ## Resources
 Resources for the game 5 Parsecs From Home
 
 ## FAQ
+* This companion is intended to be used alongside the book. Some steps may have additional items/steps/etc that are not explicitly mentioned in the helper.
 * Printing
   * Use print from your browser to print your Crew Log and choose Landscape mode to get a single page for a 6 person crew.
 * Sometimes the data appears to not show the latest update
