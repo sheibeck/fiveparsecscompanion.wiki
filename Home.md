@@ -3,7 +3,7 @@ Welcome to the 5 Parsecs Companion wiki! This website is a companion application
 
 _This companion app is not intended to replace the book but is intended to be used alongside it. There are many details left out of the app, but page numbers are inserted where appropriate to allow you to quickly find more data about the rolls and information that show up in the app._
 
-> Please report issues that you find! There are a lot of options that can interact in various ways, so when the companion app seems to show something that does not line up with the rules or does not include all bonuses/penalties, etc. reporting these issues will help make this app better!
+> Please [report issues](https://github.com/sheibeck/fiveparsecscompanion/issues) that you find! There are a lot of options that can interact in various ways, so when the companion app seems to show something that does not line up with the rules or does not include all bonuses/penalties, etc. reporting these issues will help make this app better!
 
 **Supported Books**
 * ✅ 5 Parsecs From Home Core Book 
