@@ -27,7 +27,7 @@ The rules on determining the enemy pages of the book are accounted for in the co
 **World Traits**
 Some world traits affect encounters. Check any traits that apply to the world you are currently on.
 
-** Specific Enemy**
+**Specific Enemy**
 When using the Specific Enemy box, use the exact spelling from the 5 Parsecs Rulebook for the enemy names. If the name is invalid, you will receive a red popup notice.
 
 #### Deployment Conditions
@@ -52,4 +52,4 @@ Resources for the game 5 Parsecs From Home
   * Use print from your browser to print your Crew Log and choose Landscape mode to get a single page for a 6 person crew.
 * Sometimes the data appears to not show the latest update
   * This most often shows up when you use more than one device with your account. We use AWS DataSync which stores data on local storage, 
-then queues it up to push to the server. If you log into one device and update the data, then go to your second device, the second device will asynchronously pull updated data from the server. If your data looks out of date, try refreshing your browser again. That will normally fix the issue. Also, make sure you have a good connection to the internet, or it will just pull from your local storage until it contact the server.
+then queues it up to push to the server. If you log into one device and update the data, then go to your second device, the second device will asynchronously pull updated data from the server. If your data looks out of date, try refreshing your browser again. That will normally fix the issue. Also, make sure you have a good connection to the internet, or it will just pull from your local storage until it contacts the server.
