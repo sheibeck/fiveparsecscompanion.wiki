@@ -39,8 +39,10 @@ When rerolling this section, the original dice rolls for determining numbers are
 #### Printing
 Print the battle results in portrait format for the best results. Extra spaces marked by * are additional spaces for your use as you see fit. Unique individuals weapon entries are marked with a number preceded by double asterisks (ex. **1)
 
-### 2. Post-Battle
+### 4. Post-Battle
 Helpers for the Post-Battle steps of a campaign turn.
+#### Campaign Event/Character Event
+The tables for these events have a lot of information and the ability to roll on these tables was intentionally left out at this time. Please use the book for these 2 events.
 
 ## Resources
 Resources for the game 5 Parsecs From Home
