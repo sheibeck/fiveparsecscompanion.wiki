@@ -6,8 +6,8 @@ _This companion app is not intended to replace the book but is intended to be us
 > Please report issues that you find! There are a lot of options that can interact in various ways, so when the companion app seems to show something that does not line up with the rules or does not include all bonuses/penalties, etc. reporting these issues will help make this app better!
 
 **Supported Books**
-✅ 5 Parsecs From Home Core Book 
-❌ Trailblazer's Toolkit
+* ✅ 5 Parsecs From Home Core Book 
+* ❌ Trailblazer's Toolkit
 
 ## Crew List
 Lists all available Crews that you have created. Clicking the Edit button will take you to the Crew Edit page.
