@@ -34,8 +34,11 @@ Some world traits affect encounters. Check any traits that apply to the world yo
 **Specific Enemy**
 When using the Specific Enemy box, use the exact spelling from the 5 Parsecs Rulebook for the enemy names. If the name is invalid, you will receive a red popup notice.
 
+**Enemy Weapons**
+Enemy weapons are listed next to their profile in the Determine the Enemy section. The weapon profiles are automatically populated in the Weapons section.
+
 **Unique Individuals**
-Unique individual tables are not populated yet. You will need to roll up your own when they show up they are labeled as __Unique__ and their weapons spaces are noted by *1 && **1. (TBD when this will be implmented.)
+Unique individual tables are not populated yet. You will need to roll up your own when they show up they are labeled as __Unique__ and their weapons spaces are noted by *1 && **1. (TBD when this will be implemented.)
 
 #### Deployment Conditions
 This section will denote deployment conditions and in the case of a fight with a Rival will tell you the Rival attack type. **Note: if the rival attack type is an Ambush, the number of crew for this mission is automatically reduced by one. Note the dropdown will change when this happens**
