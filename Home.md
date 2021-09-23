@@ -9,6 +9,9 @@ _This companion app is not intended to replace the book but is intended to be us
 * ✅ 5 Parsecs From Home Core Book 
 * ❌ Trailblazer's Toolkit
 
+## Creating an Account
+* If you have a Gmail email address, click the Sign in with AWS button, then you can one-click login with your Google account.
+
 ## Crew List
 Lists all available Crews that you have created. Clicking the Edit button will take you to the Crew Edit page.
 
