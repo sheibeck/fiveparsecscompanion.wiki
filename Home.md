@@ -15,7 +15,7 @@ _This companion app is not intended to replace the book but is intended to be us
 ## Crew List
 Lists all available Crews that you have created. Clicking the Edit button will take you to the Crew Edit page.
 
-## Campaign Turn (In progress)
+## Campaign Turn
 Tools for helping you play a campaign turn. To reroll any section just click on the dice icon for that section. To reroll the entire encounter, click on the large dice near the top of the screen.
 
 ### 1. Travel
